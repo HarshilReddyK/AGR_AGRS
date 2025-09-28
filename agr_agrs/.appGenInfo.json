@@ -1,0 +1,29 @@
+{
+  "generationParameters": {
+    "generationDate": "Sun Sep 28 2025 07:35:07 GMT+0000 (Coordinated Universal Time)",
+    "generatorPlatform": "SAP Business Application Studio",
+    "serviceType": "SAP System (ABAP On-Premise)",
+    "metadataFilename": "",
+    "serviceUrl": "http://capmlaunchpad:7777/sap/opu/odata/sap/ZHR_AGR_AGRS_SRV",
+    "appName": "agr_agrs",
+    "appTitle": "composite role vs single role",
+    "appDescription": "An SAP Fiori application for AGR_AGRS.",
+    "appNamespace": "ns",
+    "ui5Theme": "sap_horizon",
+    "ui5Version": "1.108.9",
+    "enableCodeAssist": false,
+    "enableEslint": false,
+    "enableTypeScript": false,
+    "showMockDataInfo": true,
+    "generatorVersion": "1.18.7",
+    "template": "List Report Page V2",
+    "generatorName": "SAP Fiori Application Generator",
+    "entityRelatedConfig": [
+      {
+        "type": "Main Entity",
+        "value": "Z_ODATA_AGR_AGRSSet"
+      }
+    ],
+    "launchText": "To launch the generated application, run the following from the generated application root folder:\n\n```\n    npm start\n```"
+  }
+}
